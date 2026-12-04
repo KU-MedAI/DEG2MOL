@@ -1,3 +1,5 @@
+![logo](https://github.com/user-attachments/assets/ca52f3ef-90b4-4770-a441-c7d02ee02bcb)
+
 # DEG2MOL: Conditional Latent Flow Matching for Transcriptome-Guided De Novo Drug Design
 
 ![DEG2MOL overview](figures/overview.png)
